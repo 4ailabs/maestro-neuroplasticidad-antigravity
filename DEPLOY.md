@@ -1,29 +1,15 @@
 # Guía de Despliegue: GitHub y Vercel
 
-Sigue estos pasos para subir tu aplicación a internet.
+✅ **El código ya está subido a GitHub**: https://github.com/4ailabs/maestro-neuroplasticidad-antigravity
 
-## 1. Subir a GitHub
-
-Ya he inicializado el repositorio local por ti. Ahora necesitas conectarlo a GitHub.
-
-1.  Ve a [github.com/new](https://github.com/new) e inicia sesión.
-2.  Crea un nuevo repositorio llamado `maestro-neuroplasticidad` (o el nombre que prefieras).
-3.  **No** marques ninguna casilla (README, .gitignore, license) ya que ya tenemos esos archivos.
-4.  Copia los comandos que aparecen bajo el título **"…or push an existing repository from the command line"**. Deberían verse así:
-
-    ```bash
-    git remote add origin https://github.com/TU_USUARIO/maestro-neuroplasticidad.git
-    git branch -M main
-    git push -u origin main
-    ```
-
-5.  Ejecuta esos comandos en tu terminal (puedes abrir una nueva terminal en tu editor o usar la que tienes).
+Sigue estos pasos para desplegar tu aplicación en Vercel.
 
 ## 2. Desplegar en Vercel
 
 1.  Ve a [vercel.com](https://vercel.com) e inicia sesión con tu cuenta de GitHub.
 2.  Haz clic en **"Add New..."** -> **"Project"**.
-3.  Verás tu repositorio `maestro-neuroplasticidad` en la lista "Import Git Repository". Haz clic en **"Import"**.
+3.  Verás tu repositorio `maestro-neuroplasticidad-antigravity` en la lista "Import Git Repository". Haz clic en **"Import"**.
+4.  Vercel detectará automáticamente que es un proyecto Vite y configurará los comandos de build correctamente.
 
 ## 3. Configuración Crítica (Environment Variables)
 
