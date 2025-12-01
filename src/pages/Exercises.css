@@ -1,0 +1,111 @@
+.exercises-page {
+    height: 100%;
+    overflow-y: auto;
+    background-color: var(--color-bg);
+}
+
+.exercises-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--spacing-2xl) var(--spacing-lg);
+}
+
+.exercises-title {
+    font-size: var(--font-size-3xl);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xl);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+}
+
+.page-title-icon {
+    flex-shrink: 0;
+}
+
+.exercise-categories {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.exercise-category {
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.category-title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    font-size: var(--font-size-xl);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-lg);
+}
+
+.category-icon {
+    flex-shrink: 0;
+    color: var(--color-primary);
+}
+
+.exercise-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.exercise-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md) var(--spacing-lg);
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    text-align: left;
+}
+
+.exercise-button:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--color-shadow);
+}
+
+.exercise-name {
+    font-size: var(--font-size-base);
+    color: var(--color-text);
+    font-weight: 500;
+}
+
+.exercise-button:hover .exercise-name {
+    color: var(--color-primary);
+}
+
+.exercise-arrow {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    transition: transform var(--transition-fast);
+    flex-shrink: 0;
+}
+
+.exercise-button:hover .exercise-arrow {
+    transform: translateX(4px);
+    color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+    .exercises-container {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .exercise-items {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,125 @@
+.message-bubble {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    animation: fadeIn var(--transition-base);
+}
+
+.message-user {
+    flex-direction: row-reverse;
+}
+
+.message-assistant {
+    flex-direction: row;
+}
+
+.message-avatar {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.message-content-wrapper {
+    position: relative;
+    max-width: 70%;
+    min-width: 100px;
+}
+
+.message-user .message-content-wrapper {
+    margin-left: auto;
+}
+
+.message-content {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    line-height: 1.6;
+    word-wrap: break-word;
+}
+
+.message-user .message-content {
+    background-color: var(--color-user-bubble);
+    color: var(--color-user-text);
+    border-bottom-right-radius: var(--radius-sm);
+}
+
+.message-assistant .message-content {
+    background-color: var(--color-ai-bubble);
+    color: var(--color-ai-text);
+    border-bottom-left-radius: var(--radius-sm);
+    border: 1px solid var(--color-border);
+}
+
+.message-content p {
+    margin: 0 0 var(--spacing-sm) 0;
+}
+
+.message-content p:last-child {
+    margin-bottom: 0;
+}
+
+.message-content strong {
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.message-assistant .message-content strong {
+    color: var(--color-primary);
+}
+
+.message-user .message-content strong {
+    color: var(--color-accent);
+}
+
+.message-content ul {
+    margin: var(--spacing-sm) 0;
+    padding-left: var(--spacing-lg);
+}
+
+.message-content li {
+    margin: var(--spacing-xs) 0;
+}
+
+.copy-button {
+    position: absolute;
+    top: var(--spacing-sm);
+    right: var(--spacing-sm);
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--spacing-xs);
+    opacity: 0;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+    color: var(--color-text-secondary);
+}
+
+.message-content-wrapper:hover .copy-button {
+    opacity: 1;
+}
+
+.copy-button:hover {
+    background-color: var(--color-bg-tertiary);
+    color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+    .message-content-wrapper {
+        max-width: 85%;
+    }
+
+    .message-avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 1.2rem;
+    }
+
+    .copy-button {
+        opacity: 1;
+    }
+}

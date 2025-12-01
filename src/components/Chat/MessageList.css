@@ -1,0 +1,13 @@
+.message-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+    .message-list {
+        padding: var(--spacing-md);
+    }
+}

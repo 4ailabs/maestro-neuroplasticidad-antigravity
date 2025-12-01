@@ -1,0 +1,115 @@
+.chat-page {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-bg);
+}
+
+.chat-input-area {
+    margin-top: auto;
+}
+
+.error-message {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background-color: #fee;
+    color: #c33;
+    border-top: 1px solid #fcc;
+    font-size: var(--font-size-sm);
+}
+
+.chat-header-info {
+    position: absolute;
+    top: var(--spacing-md);
+    right: var(--spacing-lg);
+    z-index: 10;
+}
+
+.message-counter {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+    background-color: var(--color-bg-secondary);
+    padding: 4px 8px;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--color-border);
+}
+
+.message-counter.limit-reached {
+    color: var(--color-error);
+    border-color: var(--color-error);
+    background-color: rgba(239, 68, 68, 0.1);
+}
+
+.limit-banner {
+    background-color: rgba(239, 68, 68, 0.1);
+    border: 1px solid var(--color-error);
+    color: var(--color-error);
+    padding: var(--spacing-md);
+    margin: 0 var(--spacing-lg) var(--spacing-md);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    font-size: var(--font-size-sm);
+}
+
+.chat-input-area {
+    padding: var(--spacing-md);
+    background-color: var(--color-bg-primary);
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.api-key-warning {
+    max-width: 600px;
+    margin: var(--spacing-2xl) auto;
+    padding: var(--spacing-2xl);
+    text-align: center;
+    background-color: var(--color-bg-secondary);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-lg);
+}
+
+.api-key-warning svg {
+    color: var(--color-accent);
+    margin-bottom: var(--spacing-lg);
+}
+
+.api-key-warning h2 {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.api-key-warning p {
+    color: var(--color-text);
+    margin-bottom: var(--spacing-lg);
+}
+
+.api-key-warning ol {
+    text-align: left;
+    max-width: 500px;
+    margin: 0 auto;
+    padding-left: var(--spacing-xl);
+}
+
+.api-key-warning li {
+    margin: var(--spacing-sm) 0;
+    color: var(--color-text);
+}
+
+.api-key-warning code {
+    background-color: var(--color-bg-tertiary);
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+}
+
+.api-key-warning a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}

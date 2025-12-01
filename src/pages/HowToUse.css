@@ -1,0 +1,101 @@
+.how-to-use-page {
+    height: 100%;
+    overflow-y: auto;
+    background-color: var(--color-bg);
+}
+
+.how-to-use-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--spacing-2xl) var(--spacing-lg);
+}
+
+.how-to-use-container h1 {
+    font-size: var(--font-size-3xl);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xl);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+}
+
+.page-title-icon {
+    flex-shrink: 0;
+}
+
+.guide-section {
+    margin-bottom: var(--spacing-2xl);
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+}
+
+.guide-section h2 {
+    color: var(--color-primary);
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-md);
+}
+
+.guide-section p {
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.guide-section ul {
+    padding-left: var(--spacing-xl);
+}
+
+.guide-section li {
+    margin: var(--spacing-sm) 0;
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.modes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+.mode-card {
+    text-align: center;
+    padding: var(--spacing-lg);
+    background-color: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-base);
+}
+
+.mode-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px var(--color-shadow);
+}
+
+.mode-icon {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.mode-card h3 {
+    color: var(--color-primary);
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-sm);
+}
+
+.mode-card p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+    .how-to-use-container {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .modes-grid {
+        grid-template-columns: 1fr;
+    }
+}
